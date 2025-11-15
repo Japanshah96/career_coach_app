@@ -1,0 +1,8 @@
+[
+    {"id":"skill_kafka","name":"Apache Kafka","aliases":["kafka","kafka streams"]},
+    {"id":"skill_python","name":"Python","aliases":["python3","py"]},
+    {"id":"skill_react","name":"React","aliases":["react.js","reactjs"]},
+    {"id":"skill_flask","name":"Flask","aliases":["python flask"]},
+    {"id":"skill_java","name":"Java","aliases":["jdk","jvm","spring"]}
+  ]
+  
